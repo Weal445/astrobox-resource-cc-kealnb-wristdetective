@@ -1,0 +1,84 @@
+{
+  "item": {
+    "id": "cc.kealnb.wristdetective",
+    "restype": "quick_app",
+    "name": "腕上侦探社",
+    "description": "抬腕开案，真相藏在线索里。《腕上侦探社》是一款专为小米手环和 REDMI 手表打造的推理游戏\n收录 50 道进阶案件，分为五章。从还原证物位置、重建事件时间线，到交叉核对真假口供，每一案都需要把多条线索拼在一起，才能推出唯一答案。\n答对后可查看完整解析，破案进度自动保存，随时都能回到手腕上继续调查。\n​\n​腕上侦探社等你来玩",
+    "preview": [
+      "media/15159.png",
+      "media/15161.png",
+      "media/15157.png",
+      "media/15163.png",
+      "media/15164.png",
+      "media/15162.png"
+    ],
+    "icon": "media/15165.png",
+    "cover": "media/15166.png",
+    "author": [
+      {
+        "name": "Keal",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "获取激活码",
+      "url": "https://kealnb.cc",
+      "icon": "link-simple"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmrw6": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmrw5xring": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb9p": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb10p": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-方屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb10": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-胶囊屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb10nfc": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-胶囊屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb11": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-胶囊屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb11nfc": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-胶囊屏款.rpk",
+      "versionCode": 4
+    },
+    "xmb9": {
+      "version": "2.0.0",
+      "file_name": "downloads/腕上侦探社-胶囊屏款.rpk",
+      "versionCode": 4
+    }
+  },
+  "ext": {}
+}
